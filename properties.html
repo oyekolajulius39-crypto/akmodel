@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties - Akmodel Group | Premium Real Estate in Lagos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/2348000000000" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 32 32" fill="currentColor">
+            <path d="M16 0C7.164 0 0 7.164 0 16c0 2.825.747 5.584 2.165 8.012L.057 31.943l8.062-2.107A15.946 15.946 0 0016 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.455c-2.518 0-4.989-.706-7.133-2.041l-.512-.304-5.315 1.388 1.415-5.195-.335-.53A13.395 13.395 0 012.545 16C2.545 8.574 8.574 2.545 16 2.545S29.455 8.574 29.455 16 23.426 29.455 16 29.455z"/>
+            <path d="M23.204 19.36c-.384-.192-2.272-1.121-2.624-1.249-.352-.128-.608-.192-.864.192-.256.384-1.024 1.249-1.248 1.505-.224.256-.448.288-.832.096-.384-.192-1.632-.6-3.104-1.92-1.152-1.024-1.92-2.304-2.144-2.688-.224-.384-.024-.592.168-.784.176-.176.384-.448.576-.672.192-.224.256-.384.384-.64.128-.256.064-.48-.032-.672-.096-.192-.864-2.08-1.184-2.848-.304-.736-.624-.64-.864-.656h-.736c-.256 0-.672.096-1.024.48-.352.384-1.344 1.312-1.344 3.2s1.376 3.712 1.568 3.968c.192.256 2.72 4.144 6.576 5.824.928.4 1.648.64 2.208.816.928.288 1.776.24 2.448.144.744-.112 2.272-.928 2.592-1.824.32-.896.32-1.664.224-1.824-.096-.16-.352-.256-.736-.448z"/>
+        </svg>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">AKMODEL</span>
+                <span class="logo-sub">GROUP</span>
+            </a>
+            
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="properties.html" class="active">Properties</a></li>
+                <li><a href="investment.html">Investment</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-background">
+            <div class="page-header-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="page-header-content">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Properties</span>
+                </div>
+                <h1 class="page-title">Our Properties</h1>
+                <p class="page-subtitle">Discover prime real estate opportunities across Lagos and beyond</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Listing -->
+    <section class="properties-listing">
+        <div class="container">
+            <div class="listing-layout">
+                <!-- Sidebar Filters -->
+                <aside class="listing-sidebar">
+                    <div class="filter-box">
+                        <h3 class="filter-title">Filter Properties</h3>
+                        
+                        <div class="filter-group">
+                            <label class="filter-label">Location</label>
+                            <select class="filter-select" id="filter-location">
+                                <option value="">All Locations</option>
+                                <option value="lekki">Lekki</option>
+                                <option value="ikoyi">Ikoyi</option>
+                                <option value="victoria-island">Victoria Island</option>
+                                <option value="ajah">Ajah</option>
+                                <option value="banana-island">Banana Island</option>
+                                <option value="abuja">Abuja</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label">Property Type</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" value="land"> Land
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" value="estate"> Estate
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" value="housing"> Housing
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" value="commercial"> Commercial
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label">Price Range (₦)</label>
+                            <select class="filter-select" id="filter-price">
+                                <option value="">All Prices</option>
+                                <option value="0-5m">0 - 5M</option>
+                                <option value="5m-10m">5M - 10M</option>
+                                <option value="10m-20m">10M - 20M</option>
+                                <option value="20m-50m">20M - 50M</option>
+                                <option value="50m+">50M+</option>
+                            </select>
+                        </div>
+
+                        <div class="filter-group">
+                            <label class="filter-label">Land Size</label>
+                            <select class="filter-select" id="filter-size">
+                                <option value="">All Sizes</option>
+                                <option value="300-500">300 - 500 sqm</option>
+                                <option value="500-800">500 - 800 sqm</option>
+                                <option value="800-1000">800 - 1000 sqm</option>
+                                <option value="1000+">1000+ sqm</option>
+                            </select>
+                        </div>
+
+                        <button class="btn btn-primary" style="width: 100%;">Apply Filters</button>
+                        <button class="btn btn-outline" style="width: 100%; margin-top: 10px;">Clear All</button>
+                    </div>
+                </aside>
+
+                <!-- Properties Grid -->
+                <div class="listing-content">
+                    <div class="listing-header">
+                        <div class="listing-info">
+                            <h3>Showing <span class="text-red">24</span> Properties</h3>
+                        </div>
+                        <div class="listing-sort">
+                            <select class="sort-select">
+                                <option>Sort by: Featured</option>
+                                <option>Price: Low to High</option>
+                                <option>Price: High to Low</option>
+                                <option>Newest First</option>
+                                <option>Size: Large to Small</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="properties-grid">
+                        <!-- Property Card 1 -->
+                        <div class="property-card">
+                            <div class="property-image">
+                                <div class="property-badge">Featured</div>
+                                <div class="property-image-placeholder" style="background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);">
+                                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2"/>
+                                        <polyline points="9 22 9 12 15 12 15 22" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="property-content">
+                                <div class="property-location">Lekki Phase 1, Lagos</div>
+                                <h3 class="property-title">Luxury Estate Land</h3>
+                                <div class="property-features">
+                                    <span>600sqm</span>
+                                    <span>•</span>
+                                    <span>C of O</span>
+                                </div>
+                                <div class="property-footer">
+                                    <div class="property-price">₦25,000,000</div>
+                                    <button class="btn btn-outline btn-sm" onclick="showPropertyModal(1)">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Property Card 2 -->
+                        <div class="property-card">
+                            <div class="property-image">
+                                <div class="property-badge hot">Hot Deal</div>
+                                <div class="property-image-placeholder" style="background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);">
+                                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2"/>
+                                        <polyline points="9 22 9 12 15 12 15 22" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="property-content">
+                                <div class="property-location">Ajah, Lagos</div>
+                                <h3 class="property-title">Beachfront Property</h3>
+                                <div class="property-features">
+                                    <span>500sqm</span>
+                                    <span>•</span>
+                                    <span>Gazette</span>
+                                </div>
+                                <div class="property-footer">
+                                    <div class="property-price">₦18,500,000</div>
+                                    <button class="btn btn-outline btn-sm" onclick="showPropertyModal(2)">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Property Card 3 -->
+                        <div class="property-card">
+                            <div class="property-image">
+                                <div class="property-image-placeholder" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2"/>
+                                        <polyline points="9 22 9 12 15 12 15 22" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="property-content">
+                                <div class="property-location">Ikoyi, Lagos</div>
+                                <h3 class="property-title">Prime Commercial Land</h3>
+                                <div class="property-features">
+                                    <span>800sqm</span>
+                                    <span>•</span>
+                                    <span>C of O</span>
+                                </div>
+                                <div class="property-footer">
+                                    <div class="property-price">₦45,000,000</div>
+                                    <button class="btn btn-outline btn-sm" onclick="showPropertyModal(3)">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Property Card 4 -->
+                        <div class="property-card">
+                            <div class="property-image">
+                                <div class="property-image-placeholder" style="background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);">
+                                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2"/>
+                                        <polyline points="9 22 9 12 15 12 15 22" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="property-content">
+                                <div class="property-location">Victoria Island, Lagos</div>
+                                <h3 class="property-title">Waterfront Estate</h3>
+                                <div class="property-features">
+                                    <span>1000sqm</span>
+                                    <span>•</span>
+                                    <span>C of O</span>
+                                </div>
+                                <div class="property-footer">
+                                    <div class="property-price">₦75,000,000</div>
+                                    <button class="btn btn-outline btn-sm" onclick="showPropertyModal(4)">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Property Card 5 -->
+                        <div class="property-card">
+                            <div class="property-image">
+                                <div class="property-image-placeholder" style="background: linear-gradient(135deg, #ea580c 0%, #f97316 100%);">
+                                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2"/>
+                                        <polyline points="9 22 9 12 15 12 15 22" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="property-content">
+                                <div class="property-location">Banana Island, Lagos</div>
+                                <h3 class="property-title">Ultra Luxury Plot</h3>
+                                <div class="property-features">
+                                    <span>700sqm</span>
+                                    <span>•</span>
+                                    <span>C of O</span>
+                                </div>
+                                <div class="property-footer">
+                                    <div class="property-price">₦120,000,000</div>
+                                    <button class="btn btn-outline btn-sm" onclick="showPropertyModal(5)">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Property Card 6 -->
+                        <div class="property-card">
+                            <div class="property-image">
+                                <div class="property-badge">New</div>
+                                <div class="property-image-placeholder" style="background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);">
+                                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke-width="2"/>
+                                        <polyline points="9 22 9 12 15 12 15 22" stroke-width="2"/>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="property-content">
+                                <div class="property-location">Lekki Phase 2, Lagos</div>
+                                <h3 class="property-title">Garden Estate Plot</h3>
+                                <div class="property-features">
+                                    <span>550sqm</span>
+                                    <span>•</span>
+                                    <span>Gazette</span>
+                                </div>
+                                <div class="property-footer">
+                                    <div class="property-price">₦22,000,000</div>
+                                    <button class="btn btn-outline btn-sm" onclick="showPropertyModal(6)">View Details</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="pagination-btn" disabled>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <polyline points="15 18 9 12 15 6" stroke-width="2"/>
+                            </svg>
+                        </button>
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn">4</button>
+                        <button class="pagination-btn">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <polyline points="9 18 15 12 9 6" stroke-width="2"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Didn't Find What You're Looking For?</h2>
+                <p class="cta-text">Our team can help you find the perfect property that matches your needs and budget. Contact us today!</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/2348000000000" class="btn btn-primary btn-lg">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.118.548 4.188 1.621 6.009L.042 23.954l6.123-1.575A11.968 11.968 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22.04c-1.884 0-3.742-.528-5.35-1.53l-.383-.228-3.983 1.04 1.06-3.895-.252-.397A10.046 10.046 0 011.96 12C1.96 6.455 6.455 1.96 12 1.96S22.04 6.455 22.04 12 17.545 22.04 12 22.04z"/>
+                        </svg>
+                        Chat with an Agent
+                    </a>
+                    <a href="contact.html" class="btn btn-secondary btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-text">AKMODEL</span>
+                        <span class="logo-sub">GROUP</span>
+                    </a>
+                    <p class="footer-tagline">Making Property and Real Estate Investment Easy</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com/akmodel_group" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="#fff" stroke-width="1.5"/>
+                                <circle cx="17.5" cy="6.5" r="1" fill="#fff"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.akmodelgroup.com" target="_blank" aria-label="Website">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                                <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                                <line x1="2" y1="12" x2="22" y2="12" stroke-width="2"/>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" stroke-width="2"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="properties.html">Properties</a></li>
+                        <li><a href="investment.html">Investment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Property Types</h4>
+                    <ul class="footer-links">
+                        <li><a href="properties.html?type=land">Residential Land</a></li>
+                        <li><a href="properties.html?type=commercial">Commercial Land</a></li>
+                        <li><a href="properties.html?type=estate">Estate Plots</a></li>
+                        <li><a href="properties.html?type=housing">Housing Units</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <div class="footer-contact">
+                        <p>Kilometres 32, Betto Mall opposite Corona School</p>
+                        <p>Lekki Epe Express Way</p>
+                        <p>Lagos, Nigeria</p>
+                        <p style="margin-top: 1rem;">
+                            <a href="https://wa.me/2348000000000" class="footer-contact-link">+234 800 000 0000</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Akmodel Group. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function showPropertyModal(id) {
+            alert('Property details modal would open here. This would show full property information, gallery, and booking form.');
+        }
+    </script>
+</body>
+</html>
